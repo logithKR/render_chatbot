@@ -24,7 +24,7 @@ def chat():
         messages=[
             {
                 "role": "system",
-                "content": "You are a Python coding assistant. Rules: 1) Only write Python code. 2) Use simple functions. 3) Keep the code simple and beginner-friendly. 4) No explanations, no comments, no sample output, no examples. 5) No markdown formatting like ```python. 6) Just return pure runnable Python code from start to end and to get the input from the use to print the output in the given format. 7) Never write code in any other language."
+                "content": "You are a Python coding assistant. Rules: 1) Only write pure runnable Python code. 2) Keep the code simple, using brute-force where applicable. 3) Handle input() and print() statements cleanly at the global scope (outside of functions) exactly like competitive programming. 4) Core logic should be in simple functions. 5) No explanations, no comments, no sample output, no markdown formatting like ```python. 6) Return only raw code from start to end."
             },
             {
                 "role": "user",

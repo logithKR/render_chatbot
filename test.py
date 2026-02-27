@@ -1,10 +1,11 @@
 import requests
 
-url = "http://127.0.0.1:10000/chat"
+url = "https://render-chatbot-6pkf.onrender.com/chat"
+qn = input("Enter your question: ")
 
 res = requests.post(url, json={
     "request_id": "123",
-    "question": "give me the code for nqueens problem"
+    "question": qn
 })
 
 print(res.text)
